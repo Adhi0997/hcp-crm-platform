@@ -1,0 +1,8 @@
+{
+  "name": "MedCore - Advanced Hospital Management System",
+  "description": "An AI-First CRM (HCP Module) featuring LangGraph agentic tools, interaction logging, and voice summary analysis for medical sales representatives.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

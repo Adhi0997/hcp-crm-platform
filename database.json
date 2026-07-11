@@ -1,0 +1,56 @@
+{
+  "users": [],
+  "hcp": [
+    {
+      "id": "hcp_1",
+      "name": "Dr. Ramesh Kumar",
+      "specialization": "Cardiology",
+      "hospital": "Apollo Hospitals",
+      "city": "Delhi",
+      "phone": "+91 98765 43210",
+      "email": "ramesh.kumar@apollo.com"
+    },
+    {
+      "id": "hcp_2",
+      "name": "Dr. Priya Sharma",
+      "specialization": "Diabetology",
+      "hospital": "Fortis Healthcare",
+      "city": "Mumbai",
+      "phone": "+91 98123 45678",
+      "email": "priya.sharma@fortis.com"
+    },
+    {
+      "id": "hcp_3",
+      "name": "Dr. Amit Patel",
+      "specialization": "Oncology",
+      "hospital": "Tata Memorial",
+      "city": "Mumbai",
+      "phone": "+91 99223 34455",
+      "email": "amit.patel@tmc.gov"
+    }
+  ],
+  "interaction": [],
+  "inventory": [
+    {
+      "id": "mat_1",
+      "name": "Glycomet GP2 Brochure",
+      "category": "Brochure",
+      "stock": 150,
+      "unit": "pcs"
+    },
+    {
+      "id": "mat_2",
+      "name": "Lipril 10mg Samples",
+      "category": "Sample",
+      "stock": 500,
+      "unit": "tabs"
+    },
+    {
+      "id": "mat_3",
+      "name": "Cardiovascular Risk Study 2026",
+      "category": "Clinical Study",
+      "stock": 80,
+      "unit": "pcs"
+    }
+  ]
+}
